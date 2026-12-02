@@ -40,10 +40,11 @@
     "@types/react": "*",
     "@types/react-dom": "*",
     "@vitejs/plugin-react": "*",
-    "@vitest/coverage-v8": "*",
+    "@vitest/coverage-v8": "5.1.2",
     "jsdom": "*",
     "typescript": "*",
-    "vite-plus": "*"
+    "vite-plus": "0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5",
+    "vitest": "5.1.2"
   },
   "peerDependencies": {
     "@faasjs/core": ">=8.0.0-beta.45",
